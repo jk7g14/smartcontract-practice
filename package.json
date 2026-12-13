@@ -16,5 +16,10 @@
   },
   "dependencies": {
     "typescript": "^5.9.2"
+  },
+  "resolutions": {
+    "**/ethers/ws": "^8.23.0",
+    "**/mocha/serialize-javascript": "^7.0.3",
+    "**/solc/tmp": "^0.2.6"
   }
 }
